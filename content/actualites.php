@@ -8,6 +8,38 @@
 $legacy = require __DIR__ . '/actualites-archive.php';
 $new = [
     [
+        'slug'=>'construction-locaux-non-residentiels-octobre-2026-autorisations-sdes',
+        'title'=>'Construction de locaux : 36,6 millions de m² autorisés sur douze mois à fin octobre 2026',
+        'excerpt'=>'Le SDES constate un recul de 4,4 % des surfaces autorisées de locaux non résidentiels sur douze mois. Ce que montrent les résultats publiés fin novembre pour le tertiaire et les études RE2020.',
+        'date'=>'2026-12-03',
+        'source_name'=>'SDES, Construction de locaux : résultats à fin octobre 2026, publication du 27 novembre 2026',
+        'source_url'=>'https://www.statistiques.developpement-durable.gouv.fr/construction-de-locaux-resultats-fin-octobre-2026-france-entiere',
+        'body'=><<<'HTML'
+<p><strong>Le Service des données et études statistiques (SDES) a publié le 27 novembre 2026 les chiffres de la construction de locaux non résidentiels à fin octobre.</strong> Sur les douze mois allant de novembre 2025 à octobre 2026, les surfaces autorisées atteignent <strong>36,6 millions de m²</strong>, soit une baisse de <strong>4,4 %</strong> par rapport aux douze mois précédents. Ces résultats éclairent l'activité des projets de bureaux, commerces, locaux industriels et autres bâtiments non résidentiels, mais ne changent pas les règles de la RE2020.</p>
+<h2>9,8 millions de m² autorisés sur les trois derniers mois</h2>
+<p>Selon le SDES, les autorisations de construire des locaux non résidentiels enregistrées entre août et octobre 2026 représentent <strong>9,8 millions de m²</strong>. Cette surface recule de <strong>2,3 %</strong> par rapport aux mêmes trois mois de 2025. Il s'agit de surfaces de plancher enregistrées dans la statistique de construction, pas d'un nombre de permis ou de projets.</p>
+<p>Le recul sur douze mois est plus marqué que celui du dernier trimestre glissant. Ces deux indicateurs ne racontent pas exactement la même chose : le premier donne une tendance plus longue, tandis que le second rend plus perceptibles les changements récents. Aucun des deux ne permet à lui seul de prédire une reprise ou un ralentissement certain des chantiers futurs.</p>
+<h2>Quelles catégories de locaux sont concernées ?</h2>
+<p>La publication couvre les locaux <strong>non résidentiels</strong> : le périmètre statistique est plus large que les seuls bureaux ou commerces. Il comprend différentes catégories d'activité, qui peuvent avoir des rythmes de construction contrastés. Il ne faut donc pas appliquer le recul global de 4,4 % à chaque catégorie de bâtiments individuellement sans consulter les tableaux détaillés.</p>
+<p>Le SDES publie également des séries sur les surfaces de locaux commencés. Il convient de distinguer les <strong>autorisations</strong>, qui concernent les projets autorisés, des <strong>mises en chantier</strong>, qui correspondent à un autre stade de réalisation. Une autorisation peut être modifiée, différée ou ne pas se traduire immédiatement par le début des travaux.</p>
+<h2>Quel lien avec les études RE2020 du tertiaire ?</h2>
+<p>Depuis l'extension progressive du champ de la RE2020, plusieurs catégories de bâtiments non résidentiels disposent d'exigences environnementales spécifiques. Mais <strong>la statistique SDES n'est pas une liste des bâtiments soumis à la RE2020</strong> : tous les locaux comptabilisés n'obéissent pas automatiquement au même corpus de règles ni aux mêmes dates d'entrée en application.</p>
+<p>Avant de lancer une étude, les professionnels doivent identifier la destination exacte du bâtiment, son usage réglementaire, sa surface, sa configuration et la date pertinente du dépôt de permis. Notre <a href="/reglementaire/re2020-tertiaire-specifique-hotels-commerces-industrie/">dossier sur les bâtiments tertiaires spécifiques depuis 2026</a> aide à distinguer les usages et les obligations. Les <a href="/tarifs-etude-thermique-re-2020/collectif-tertiaire/">prestations d'études RE2020 pour le tertiaire et le collectif</a> permettent de préparer les calculs applicables au projet.</p>
+<h2>Ce que ces chiffres changent pour un maître d'ouvrage</h2>
+<p>Pour un projet de local professionnel en préparation, la baisse observée ne justifie ni de reporter automatiquement les études, ni de modifier les exigences de conception. Elle invite plutôt à anticiper les arbitrages économiques : coût des matériaux, calendrier, usages énergétiques, enveloppe et choix d'équipements. Une optimisation précoce est généralement plus simple qu'une correction imposée juste avant le dépôt du permis ou en cours de chantier.</p>
+<p>Les indicateurs réglementaires à examiner dépendent du projet. Sur les bâtiments relevant de la RE2020, il faut notamment vérifier les exigences de besoin bioclimatique, de consommation et d'impact environnemental dans les conditions définies par les textes applicables. Un résultat statistique national ne donne aucune dérogation à ces calculs.</p>
+<h2>Comment exploiter la prochaine publication du SDES ?</h2>
+<ul>
+<li><strong>Suivre le même périmètre :</strong> comparer des surfaces autorisées sur des périodes et catégories de locaux cohérentes.</li>
+<li><strong>Distinguer les étapes :</strong> ne pas confondre autorisations, ouvertures de chantier et bâtiments achevés.</li>
+<li><strong>Observer les tendances longues :</strong> une variation de trois mois ne suffit pas pour conclure à une évolution durable de la demande.</li>
+<li><strong>Revenir au projet concret :</strong> déterminer la réglementation applicable au bâtiment avant toute hypothèse sur l'étude RE2020.</li>
+</ul>
+<p>Pour le contexte du logement, retrouvez notre précédente <a href="/actualites/construction-logements-septembre-2026-permis-individuel-collectif/">analyse des autorisations de logements en septembre 2026</a>. Les données de locaux professionnels publiées ici portent sur un autre segment de construction.</p>
+<p><strong>Source :</strong> <a href="https://www.statistiques.developpement-durable.gouv.fr/construction-de-locaux-resultats-fin-octobre-2026-france-entiere" target="_blank" rel="noopener">SDES, Construction de locaux : résultats à fin octobre 2026, publié le 27 novembre 2026</a>.</p>
+HTML
+    ],
+    [
         'slug'=>'re2020-arrete-radiateurs-numeriques-chaleur-fatale-novembre-2026',
         'title'=>'RE2020 : un arrêté ouvre le calcul aux radiateurs numériques à récupération de chaleur',
         'excerpt'=>'Publié le 15 novembre 2026, un arrêté adapte la méthode Th-BCE 2020 aux radiateurs numériques valorisant la chaleur d’équipements informatiques. Quels systèmes sont concernés et que vérifier en étude ?',
