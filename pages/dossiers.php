@@ -4,6 +4,7 @@ $route = $GLOBALS['dossier_route'];
 $categories = $catalog['categories'];
 $articles = $catalog['articles'];
 $dossierBodies = require __DIR__ . '/../content/dossier_bodies.php';
+$dossierBodies = array_merge($dossierBodies, require __DIR__ . '/../content/dossier_acv_dynamique_20261208.php');
 $dossierBodies = array_merge($dossierBodies, require __DIR__ . '/../content/dossier_permis_modificatif_20261201.php');
 $dossierBodies = array_merge($dossierBodies, require __DIR__ . '/../content/dossier_fdes_pep_20261124.php');
 $dossierBodies = array_merge($dossierBodies, require __DIR__ . '/../content/dossier_radiateurs_20261103.php');
